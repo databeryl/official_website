@@ -27,6 +27,6 @@ window.DATABERYL_CONFIG = {
 
   contact: {
     email: 'sales.databeryl@gmail.com',
-    phone: '+91 86239 09534'
+    phone: '+91 76201 02751'
   }
 };

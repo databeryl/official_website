@@ -1,297 +1,506 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Databeryl Technologies | Web, Mobile &amp; AI Automation</title>
-<meta name="description" content="Databeryl Technologies builds websites, mobile apps and AI-powered automation for coaching classes, colleges, restaurants, retail & B2B, pharmacies, hospitals and real estate.">
-<meta name="theme-color" content="#120A0D">
-<meta property="og:title" content="Databeryl Technologies">
-<meta property="og:description" content="Driving future-ready digital transformation through AI, Web and Mobile innovation.">
-<meta property="og:image" content="assets/logo.png">
-<meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Databeryl Technologies | Website, Mobile App &amp; Software Development — Call +91 76201 02751</title>
+  <meta name="description" content="Looking for website creation, mobile app development, or custom software? Call Databeryl Technologies at +91 76201 02751 for fast, scalable web, app &amp; AI solutions.">
+  <meta name="theme-color" content="#120A0D">
+  <meta property="og:title" content="Databeryl Technologies | Website, App &amp; Software Development">
+  <meta property="og:description" content="Call +91 76201 02751 for custom websites, Android &amp; iOS mobile apps, business software, and AI automation.">
+  <meta property="og:image" content="assets/logo.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
-<!-- ================= NAV ================= -->
-<header class="nav glass" id="nav">
-  <div class="container nav-inner">
-    <a href="#top" class="brand" aria-label="Databeryl Technologies home">
-      <img src="assets/logo.png" alt="Databeryl" width="100" height="46">
-      <span>TECHNOLOGIES</span>
-    </a>
-    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav class="nav-links" id="nav-links" aria-label="Main">
+  <!-- ================= STICKY HEADER ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Databeryl Technologies home">
+        <img src="assets/logo.png" alt="Databeryl Technologies" width="96" height="44">
+        <span class="brand-text">
+          <strong>Databeryl</strong>
+          <small>Technologies</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+917620102751" class="nav-call-btn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg>
+          <span>+91 76201 02751</span>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#home">Home</a>
       <a href="#services">Services</a>
-      <a href="#industries">Industries</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#about">About</a>
       <a href="#reviews">Reviews</a>
-      <a href="#contact">Contact</a>
-      <button type="button" class="btn btn-primary btn-sm" data-open-modal>Book a Free Consultation</button>
-    </nav>
-  </div>
-</header>
-
-<main id="main">
-<!-- ================= HERO ================= -->
-<section class="hero grid-bg" id="top">
-  <canvas class="hero-canvas" aria-hidden="true"></canvas>
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="container hero-inner">
-    <div class="hero-copy">
-      <div class="chip glass up"><span class="dot"></span>Driving future-ready digital transformation</div>
-      <h1 class="hero-title">
-        <span class="w up" style="--d:.05s">We build</span> <span class="w up" style="--d:.15s">next-gen</span><br>
-        <span class="w up grad-text" style="--d:.25s">Web, Mobile &amp; AI</span><br>
-        <span class="w up" style="--d:.35s">solutions for</span> <span class="w up" style="--d:.45s">tomorrow's leaders.</span>
-      </h1>
-      <p class="hero-sub up" style="--d:.55s">Databeryl Technologies is one unified platform for your digital transformation: websites, mobile apps and AI-powered automation for education, restaurants, retail, healthcare, real estate and beyond.</p>
-      <div class="hero-ctas up" style="--d:.65s">
-        <button type="button" class="btn btn-primary btn-lg magnetic" data-open-modal>Book a Free Consultation →</button>
-        <a href="#services" class="btn btn-ghost btn-lg glass">Explore Services</a>
-      </div>
+      <a href="contact.html">Contact</a>
+      <a href="tel:+917620102751" class="mobile-call-btn">Call Now: +91 76201 02751</a>
     </div>
+  </header>
 
-    <div class="sunrise" aria-hidden="true">
-      <div class="sun-glow"></div>
-      <div class="sun-ring"></div>
-      <div class="sun"></div>
-      <div class="orbit">
-        <div class="orbit-chip glass c1">Web</div>
-        <div class="orbit-chip glass c2">Mobile</div>
-        <div class="orbit-chip glass c3 accent">AI ✦</div>
-      </div>
-      <div class="cloud">AI · Web · Apps</div>
-    </div>
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-badges">
+          <span class="hero-pill">⭐ 4.9/5 Client Rating</span>
+          <span class="hero-pill">⚡ Fast Delivery &amp; Launch</span>
+          <span class="hero-pill">✅ Free Consultation &amp; Quote</span>
+        </div>
 
-    <div class="stats up" style="--d:.8s">
-      <div class="stat glass"><div class="stat-num grad-text" data-count="100" data-suffix="+">0+</div><div class="stat-label">Systems built</div></div>
-      <div class="stat glass"><div class="stat-num grad-text" data-count="99.9" data-decimals="1" data-suffix="%">0%</div><div class="stat-label">Uptime</div></div>
-      <div class="stat glass"><div class="stat-num grad-text" data-count="24" data-suffix="/7">0/7</div><div class="stat-label">AI-automated workflows</div></div>
-      <div class="stat glass"><div class="stat-num grad-text" data-count="6" data-suffix="+">0+</div><div class="stat-label">Industries served</div></div>
-    </div>
-  </div>
-</section>
+        <h1 class="hero-title">Expert Website, Mobile App &amp; Custom Software Development</h1>
+        <p class="hero-sub">
+          Looking to launch a business website, Android/iOS mobile app, or custom software?
+          Talk directly to our engineering team today — fast turnaround, transparent pricing, and dedicated support.
+        </p>
 
-<!-- ================= SERVICES ================= -->
-<section class="section container" id="services">
-  <div class="section-head center reveal">
-    <div class="eyebrow">Core services</div>
-    <h2>Three layers of innovation. One partner.</h2>
-    <p>From your first website to fully automated operations, we design, build and scale it all under one roof.</p>
-  </div>
-
-  <div class="stack">
-    <article class="stack-card" style="--top:96px">
-      <div class="stack-copy">
-        <div class="stack-num">01</div>
-        <h3>Web Development</h3>
-        <p>Modern, high-performance and responsive web applications: fast, secure and SEO-optimised to turn visitors into customers.</p>
-        <ul class="feat">
-          <li>Business websites &amp; landing pages</li><li>E-commerce &amp; online ordering</li>
-          <li>Web portals &amp; admin dashboards</li><li>SEO, speed &amp; security built in</li>
-        </ul>
-        <div class="tags"><span>Next.js</span><span>React</span><span>Tailwind CSS</span><span>Node.js</span></div>
-      </div>
-      <div class="orb" aria-hidden="true"><div class="orb-glow"></div><div class="orb-ring"></div><div class="orb-diamond"></div>
-        <div class="orb-core glass"><svg viewBox="0 0 24 24"><path d="M3 4h18v14H3z M8 21h8 M12 18v3 M8 9l-2 2 2 2 M16 9l2 2-2 2 M13 8l-2 6"/></svg></div></div>
-    </article>
-
-    <article class="stack-card" style="--top:124px">
-      <div class="stack-copy">
-        <div class="stack-num">02</div>
-        <h3>Mobile App Development</h3>
-        <p>Native and cross-platform Android &amp; iOS applications built for scale, with smooth experiences your users will love.</p>
-        <ul class="feat">
-          <li>Android &amp; iOS apps</li><li>Booking, ordering &amp; payments</li>
-          <li>Student, patient &amp; customer apps</li><li>Push notifications &amp; analytics</li>
-        </ul>
-        <div class="tags"><span>Flutter</span><span>React Native</span><span>Kotlin</span><span>Swift</span></div>
-      </div>
-      <div class="orb" aria-hidden="true"><div class="orb-glow"></div><div class="orb-ring"></div><div class="orb-diamond"></div>
-        <div class="orb-core glass"><svg viewBox="0 0 24 24"><path d="M7 2h10a2 2 0 012 2v16a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2z M11 18h2"/></svg></div></div>
-    </article>
-
-    <article class="stack-card" style="--top:152px">
-      <div class="stack-copy">
-        <div class="stack-num">03</div>
-        <h3>AI-Powered Automation</h3>
-        <p>Custom intelligent software that schedules, answers, tracks and reports, tailored to your industry so your team can focus on growth.</p>
-        <ul class="feat">
-          <li>Auto-scheduling &amp; reminders</li><li>AI chat support (WhatsApp &amp; web)</li>
-          <li>Inventory &amp; stock tracking</li><li>Domain-specific bots &amp; reports</li>
-        </ul>
-        <div class="tags"><span>LLMs / GPT</span><span>Python</span><span>WhatsApp API</span><span>n8n / Workflows</span></div>
-      </div>
-      <div class="orb" aria-hidden="true"><div class="orb-glow"></div><div class="orb-ring"></div><div class="orb-diamond"></div>
-        <div class="orb-core glass"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div></div>
-    </article>
-  </div>
-</section>
-
-<!-- ================= INDUSTRIES ================= -->
-<section class="band grid-bg" id="industries">
-  <div class="container section">
-    <div class="section-head split reveal">
-      <div>
-        <div class="eyebrow">Industry solutions</div>
-        <h2>Built for the way your industry works.</h2>
-      </div>
-      <p>Pick your industry to see the kind of systems we build for it.</p>
-    </div>
-    <div class="pills" role="group" aria-label="Filter by industry" id="industry-pills"></div>
-    <div class="ind-panel glass reveal" id="industry-panel" aria-live="polite">
-      <div class="ind-main">
-        <div class="ind-icon"><svg viewBox="0 0 24 24"><path data-ind-icon d=""/></svg></div>
-        <h3 data-ind-name></h3>
-        <p data-ind-desc></p>
-        <div class="ind-solutions" data-ind-solutions></div>
-      </div>
-      <div class="ind-flow">
-        <div class="ind-flow-title">Example automation flow</div>
-        <ol data-ind-flow></ol>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= REVIEWS ================= -->
-<section class="section-y" id="reviews">
-  <div class="section-head center container reveal">
-    <div class="eyebrow">Client reviews</div>
-    <h2>Trusted by businesses that move fast.</h2>
-  </div>
-  <div class="marquee">
-    <div class="marquee-track" id="reviews-a"></div>
-    <div class="marquee-track reverse" id="reviews-b"></div>
-  </div>
-</section>
-
-<!-- ================= CONTACT ================= -->
-<section class="band contact" id="contact">
-  <div class="contact-glow" aria-hidden="true"></div>
-  <div class="container section contact-inner">
-    <div class="contact-copy reveal">
-      <div class="eyebrow">Enquiry</div>
-      <h2>Ready to automate and elevate your business? Let's talk.</h2>
-      <p>Tell us what you need in three quick steps. Our team will get back to you with ideas and a free consultation.</p>
-      <div class="contact-list">
-        <a class="contact-item glass" href="mailto:sales.databeryl@gmail.com">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-          <div><small>Email</small><strong>sales.databeryl@gmail.com</strong></div>
-        </a>
-        <a class="contact-item glass" href="tel:+918623909534">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg>
-          <div><small>Phone / WhatsApp</small><strong>+91 86239 09534</strong></div>
-        </a>
-        <div class="contact-row">
-          <a class="contact-item glass" href="https://www.linkedin.com/company/databeryl-technologies-private-limited/" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg><strong>LinkedIn</strong>
+        <div class="hero-actions">
+          <a href="tel:+917620102751" class="btn-hero-call">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg>
+            <span>Call Now: +91 76201 02751</span>
           </a>
-          <a class="contact-item glass" href="https://www.instagram.com/wearedataberyl/" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.01"/></svg><strong>@wearedataberyl</strong>
+          <a href="https://wa.me/917620102751?text=Hi%20Databeryl%20Team%2C%20I%20am%20interested%20in%20website%2Fapp%2Fsoftware%20development." target="_blank" rel="noopener noreferrer" class="btn-hero-outline">
+            WhatsApp Us
+          </a>
+          <a href="#services" class="btn-hero-outline">View Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE TICKER ================= -->
+    <div class="marquee-container" aria-hidden="true">
+      <div class="marquee-track">
+        <span>⚡ FAST PROJECT DELIVERY</span>
+        <span class="sep">•</span>
+        <span>⭐ 100+ SYSTEMS BUILT</span>
+        <span class="sep">•</span>
+        <span>✅ CUSTOM WEBSITE &amp; APP EXPERTS</span>
+        <span class="sep">•</span>
+        <span>🛡️ DEDICATED POST-LAUNCH SUPPORT</span>
+        <span class="sep">•</span>
+        <span>🤖 AI &amp; WHATSAPP AUTOMATION</span>
+        <span class="sep">•</span>
+        <span>💻 SCALABLE BUSINESS SOFTWARE</span>
+        <span class="sep">•</span>
+        <span>⚡ FAST PROJECT DELIVERY</span>
+        <span class="sep">•</span>
+        <span>⭐ 100+ SYSTEMS BUILT</span>
+        <span class="sep">•</span>
+        <span>✅ CUSTOM WEBSITE &amp; APP EXPERTS</span>
+        <span class="sep">•</span>
+        <span>🛡️ DEDICATED POST-LAUNCH SUPPORT</span>
+        <span class="sep">•</span>
+        <span>🤖 AI &amp; WHATSAPP AUTOMATION</span>
+        <span class="sep">•</span>
+        <span>💻 SCALABLE BUSINESS SOFTWARE</span>
+        <span class="sep">•</span>
+      </div>
+    </div>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section bg-light" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Services</h2>
+          <p>End-to-end digital solutions tailored for your business growth. Tap Call Now to discuss your project.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1 -->
+          <article class="service-card">
+            <div class="service-visual v-web">
+              <div class="service-badge">Web Development</div>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3M8 9l-2 2 2 2M16 9l2 2-2 2M13 8l-2 6"/></svg>
+            </div>
+            <div class="service-body">
+              <p class="service-desc">High-converting business websites, landing pages, corporate portals &amp; SEO-optimized web apps built with Next.js &amp; React.</p>
+              <div class="service-info">
+                <h3>Website Creation &amp; Web Apps</h3>
+                <a href="tel:+917620102751" class="btn-card-call"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg><span>Call Now</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="service-card">
+            <div class="service-visual v-app">
+              <div class="service-badge">Mobile Apps</div>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+            </div>
+            <div class="service-body">
+              <p class="service-desc">Native and cross-platform Android &amp; iOS apps (Flutter, React Native) with booking, payments &amp; push notifications.</p>
+              <div class="service-info">
+                <h3>Mobile App Development</h3>
+                <a href="tel:+917620102751" class="btn-card-call"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg><span>Call Now</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="service-card">
+            <div class="service-visual v-soft">
+              <div class="service-badge">Custom Software</div>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="18" cy="18" r="3"/></svg>
+            </div>
+            <div class="service-body">
+              <p class="service-desc">Tailor-made ERP, CRM, SaaS platforms, billing systems &amp; admin dashboards engineered around your exact workflow.</p>
+              <div class="service-info">
+                <h3>Custom Software Development</h3>
+                <a href="tel:+917620102751" class="btn-card-call"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg><span>Call Now</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="service-card">
+            <div class="service-visual v-ecom">
+              <div class="service-badge">E-Commerce</div>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.4 11.2a1 1 0 001 .8h9.8a1 1 0 001-.8L21 8H6"/></svg>
+            </div>
+            <div class="service-body">
+              <p class="service-desc">Complete online stores with UPI/Razorpay checkout, inventory management, order tracking &amp; mobile-first shopping.</p>
+              <div class="service-info">
+                <h3>E-Commerce &amp; Online Stores</h3>
+                <a href="tel:+917620102751" class="btn-card-call"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg><span>Call Now</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="service-card">
+            <div class="service-visual v-ai">
+              <div class="service-badge">AI &amp; Automation</div>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+            </div>
+            <div class="service-body">
+              <p class="service-desc">24/7 AI chat support on WhatsApp &amp; web, automated lead follow-ups, appointment reminders &amp; smart business reports.</p>
+              <div class="service-info">
+                <h3>AI &amp; WhatsApp Automation</h3>
+                <a href="tel:+917620102751" class="btn-card-call"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg><span>Call Now</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="service-card">
+            <div class="service-visual v-ui">
+              <div class="service-badge">Redesign &amp; Support</div>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg>
+            </div>
+            <div class="service-body">
+              <p class="service-desc">Modernize slow or outdated websites, boost Google Core Web Vitals speed, fix bugs &amp; get reliable ongoing maintenance.</p>
+              <div class="service-info">
+                <h3>UI/UX Redesign &amp; Maintenance</h3>
+                <a href="tel:+917620102751" class="btn-card-call"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg><span>Call Now</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+    <section class="section bg-white" id="why-us">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Choose Us?</h2>
+          <p>We deliver speed, engineering quality, and transparent communication you can count on.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon">🚀</div>
+            <h3>Fast Turnaround</h3>
+            <p>Rapid prototyping and milestone-based delivery so your website or app launches on schedule.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">💻</div>
+            <h3>Full-Stack Expertise</h3>
+            <p>Web, mobile, custom software, and AI automation engineers working together under one roof.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">📈</div>
+            <h3>Built to Convert</h3>
+            <p>Mobile-first, SEO-friendly, and fast-loading experiences designed to turn visitors into calls and leads.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🛡️</div>
+            <h3>Dedicated Support</h3>
+            <p>Direct phone and WhatsApp access to our team for updates, scaling, and post-launch care.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT & STATS ================= -->
+    <section class="section bg-light" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2>About Us</h2>
+          <p>Your Trusted Partner for Web, Mobile &amp; Software Innovation</p>
+        </div>
+
+        <p class="about-lead">
+          <strong>Databeryl Technologies</strong> builds high-performance websites, mobile apps, custom software, and AI-powered automation for growing businesses across education, healthcare, retail, real estate, restaurants, and B2B services. Whether you need a new website from scratch or a full-scale software platform, call us for a free, no-obligation consultation.
+        </p>
+
+        <div class="achievements-grid">
+          <div class="stat-card">
+            <div class="stat-num" data-count="100" data-suffix="+">100+</div>
+            <div class="stat-label">Systems &amp; Apps Built</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-count="99.9" data-decimals="1" data-suffix="%">99.9%</div>
+            <div class="stat-label">Uptime Reliability</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-count="24" data-suffix="/7">24/7</div>
+            <div class="stat-label">AI-Automated Workflows</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-count="6" data-suffix="+">6+</div>
+            <div class="stat-label">Industries Served</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT & CALLBACK ================= -->
+    <section class="section bg-white" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Call or Contact Us</h2>
+          <p>Ready to start your website, app, or software project? Call us directly or request an instant callback.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a href="tel:+917620102751" class="contact-card" aria-label="Call Databeryl Technologies at +91 76201 02751">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg>
+            </div>
+            <h3>Call Us Directly</h3>
+            <p class="contact-highlight">+91 76201 02751</p>
+            <small>Mon – Sat, 9:00 AM – 8:00 PM IST</small>
+          </a>
+
+          <a href="mailto:sales.databeryl@gmail.com" class="contact-card" aria-label="Email Databeryl Technologies at sales.databeryl@gmail.com">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </div>
+            <h3>Email Us</h3>
+            <p class="contact-highlight">sales.databeryl@gmail.com</p>
+            <small>Quick project estimates &amp; proposals</small>
+          </a>
+
+          <a href="https://wa.me/917620102751?text=Hi%20Databeryl%20Team%2C%20I%20would%20like%20to%20discuss%20a%20development%20project." target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Chat with Databeryl Technologies on WhatsApp">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 20l1.2-5.1A8.5 8.5 0 1121 11.5z"/></svg>
+            </div>
+            <h3>WhatsApp Chat</h3>
+            <p class="contact-highlight">+91 76201 02751</p>
+            <small>Share your requirements on WhatsApp</small>
           </a>
         </div>
-      </div>
-    </div>
-    <div class="contact-form" data-form-mount></div>
-  </div>
-</section>
-</main>
 
-<!-- ================= FOOTER ================= -->
-<footer class="footer">
-  <div class="footer-glow" aria-hidden="true"></div>
-  <div class="container footer-inner">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <div class="logo-glow-wrap"><div class="logo-glow" aria-hidden="true"></div><img src="assets/logo.png" alt="Databeryl Technologies" width="156" height="72"></div>
-        <p>Driving future-ready digital transformation through AI, Web and Mobile innovation.</p>
-        <div class="socials">
-          <a href="https://www.linkedin.com/company/databeryl-technologies-private-limited/" target="_blank" rel="noopener noreferrer" aria-label="Databeryl on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"/></svg></a>
-          <a href="https://www.instagram.com/wearedataberyl/" target="_blank" rel="noopener noreferrer" aria-label="Databeryl on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.01"/></svg></a>
+        <!-- Quick Callback Form -->
+        <div class="callback-box">
+          <div class="callback-copy">
+            <h3>Prefer a Callback?</h3>
+            <p>Leave your number and what you want to build — our team will call you back shortly with a free quote.</p>
+          </div>
+          <form class="callback-form" id="callback-form">
+            <input type="text" name="name" placeholder="Your Name *" required aria-label="Your Name">
+            <input type="tel" name="phone" placeholder="Phone / WhatsApp Number *" required aria-label="Phone or WhatsApp Number">
+            <select name="service" aria-label="Service Needed" required>
+              <option value="" disabled selected>Select Service *</option>
+              <option value="Website Creation">Website Creation</option>
+              <option value="Mobile App Development">Mobile App Development</option>
+              <option value="Custom Software Development">Custom Software Development</option>
+              <option value="E-Commerce Store">E-Commerce Store</option>
+              <option value="AI &amp; WhatsApp Automation">AI &amp; WhatsApp Automation</option>
+            </select>
+            <button type="submit" class="btn-submit">Request Free Callback</button>
+          </form>
+          <div class="callback-success" id="callback-success" hidden>
+            ✅ Thank you! We've received your request and will call you shortly. Need urgent help? <a href="tel:+917620102751">Call +91 76201 02751 now</a>.
+          </div>
         </div>
       </div>
-      <div class="footer-cols">
-        <div><h4>Company</h4><a href="#top">Home</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#reviews">Reviews</a></div>
-        <div><h4>Services</h4><a href="#services">Web Development</a><a href="#services">Mobile Apps</a><a href="#services">AI Automation</a><a href="#contact">Contact us</a></div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div>© <span id="year">2026</span> Databeryl Technologies. All rights reserved.</div>
-      <div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
-    </div>
-  </div>
-</footer>
+    </section>
 
-<!-- ================= MODAL ================= -->
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Book a free consultation" hidden>
-  <div class="modal-backdrop" data-close-modal></div>
-  <div class="modal-box">
-    <button type="button" class="modal-close" data-close-modal aria-label="Close dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    <div data-form-mount></div>
-  </div>
-</div>
-
-<!-- ================= TOAST ================= -->
-<div class="toast" id="toast" role="status" aria-live="polite" hidden>
-  <span class="toast-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>
-  <span class="toast-text">Enquiry submitted successfully!</span>
-</div>
-
-<!-- ================= ENQUIRY FORM TEMPLATE ================= -->
-<template id="enquiry-template">
-  <div class="eq">
-    <div class="eq-body">
-      <div class="eq-head"><div class="eq-title" data-title>Your industry</div><div class="eq-count">Step <span data-step-num>1</span> of 3</div></div>
-      <div class="eq-bars" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
-
-      <div class="eq-step" data-step="1">
-        <p class="eq-q">Which industry is your business in?</p>
-        <div class="eq-pills" role="group" aria-label="Industry" data-industries></div>
-        <div class="eq-nav end"><button type="button" class="btn btn-primary" data-next disabled>Next →</button></div>
-      </div>
-
-      <div class="eq-step" data-step="2" hidden>
-        <p class="eq-q">Which services do you need? Choose all that apply.</p>
-        <div class="eq-checks">
-          <label class="eq-check"><input type="checkbox" value="Web Development"><span><strong>Web Development</strong><small>Website, web app or portal</small></span></label>
-          <label class="eq-check"><input type="checkbox" value="Mobile App Development"><span><strong>Mobile App Development</strong><small>Android &amp; iOS apps</small></span></label>
-          <label class="eq-check"><input type="checkbox" value="AI Automation"><span><strong>AI Automation</strong><small>Chatbots, workflows &amp; smart systems</small></span></label>
+    <!-- ================= REVIEWS ================= -->
+    <section class="section bg-light" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <h2>Client Reviews</h2>
+          <p>What business owners say about working with Databeryl Technologies</p>
         </div>
-        <div class="eq-nav"><button type="button" class="btn btn-outline" data-back>← Back</button><button type="button" class="btn btn-primary" data-next disabled>Next →</button></div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-quote">"Databeryl built our coaching institute website and automated student enquiries on WhatsApp. Our leads doubled within the first month."</p>
+            <div class="review-author">— Rohan Deshmukh, Education Founder</div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-quote">"Super fast delivery and clean UI. They understood our restaurant ordering app requirements on the very first call and launched on time."</p>
+            <div class="review-author">— Amit Kulkarni, Hospitality Business</div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-quote">"We needed custom inventory and billing software for our retail stores. The dashboard is reliable, fast, and their phone support is great."</p>
+            <div class="review-author">— Priya Sharma, Retail Operations</div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-quote">"Best team for website redesign and SEO speed optimization. Our Google Ads landing page now converts callers every single day."</p>
+            <div class="review-author">— Vikram Joshi, Real Estate Consultant</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section bg-white" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers before you call or start your project</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How fast can you build a website or mobile app?</summary>
+            <p>Business websites and landing pages typically launch in 5–10 days. Custom software and Android/iOS mobile apps depend on features and usually take 3–6 weeks with weekly milestone demos.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I get a price quote for my project?</summary>
+            <p>Simply call us at <a href="tel:+917620102751">+91 76201 02751</a> or message us on WhatsApp. After a quick 10-minute discussion of your requirements, we share a clear, fixed-price proposal.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you provide domain, hosting, and post-launch support?</summary>
+            <p>Yes. We help you set up your domain, SSL security, cloud hosting, Google Analytics/Ads tracking, and provide ongoing maintenance after launch.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can you build custom software or integrate AI/WhatsApp?</summary>
+            <p>Yes. Alongside websites and mobile apps, we specialize in custom CRM/ERP portals, SaaS products, and AI-powered WhatsApp automation.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TERMS & DISCLAIMER ================= -->
+    <section class="section bg-light terms-section" id="terms">
+      <div class="container">
+        <div class="terms-card">
+          <h3>Service Terms &amp; Consultation Policy</h3>
+          <p>
+            All project timelines, deliverables, and pricing are finalized in writing after your free consultation call with Databeryl Technologies.
+            Client data and enquiry details submitted via call, WhatsApp, or callback form are used strictly to respond to your project enquiry.
+          </p>
+          <div class="terms-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <span>•</span>
+            <a href="terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="Databeryl Technologies" width="136" height="62">
+          <p>Driving future-ready digital transformation through Website Creation, Mobile Apps, Custom Software, and AI Automation.</p>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/company/databeryl-technologies-private-limited/" target="_blank" rel="noopener noreferrer" aria-label="Databeryl on LinkedIn">in</a>
+            <a href="https://www.instagram.com/wearedataberyl/" target="_blank" rel="noopener noreferrer" aria-label="Databeryl on Instagram">ig</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#why-us">Why Choose Us</a>
+          <a href="#about">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Website Creation</a>
+          <a href="#services">Mobile App Development</a>
+          <a href="#services">Custom Software</a>
+          <a href="#services">E-Commerce Stores</a>
+          <a href="#services">AI &amp; WhatsApp Automation</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <a href="tel:+917620102751">📞 +91 76201 02751</a>
+          <a href="mailto:sales.databeryl@gmail.com">✉️ sales.databeryl@gmail.com</a>
+          <a href="https://wa.me/917620102751" target="_blank" rel="noopener noreferrer">💬 WhatsApp Support</a>
+          <span class="footer-hours">Mon – Sat: 9:00 AM – 8:00 PM IST</span>
+        </div>
       </div>
 
-      <form class="eq-step eq-form" data-step="3" hidden novalidate>
-        <label>Your name *<input name="name" required autocomplete="name"></label>
-        <label>Business name *<input name="business" required autocomplete="organization"></label>
-        <label>Email *<input name="email" type="email" required autocomplete="email"></label>
-        <label>Phone / WhatsApp *<input name="phone" type="tel" required autocomplete="tel"></label>
-        <label class="full">Project overview<textarea name="overview" rows="4" placeholder="Tell us briefly what you'd like to build or automate…"></textarea></label>
-        <p class="eq-error full" data-error hidden></p>
-        <div class="eq-nav full"><button type="button" class="btn btn-outline" data-back>← Back</button><button type="submit" class="btn btn-primary" data-submit>Submit enquiry</button></div>
-        <p class="eq-note full">Your details are only used to respond to your enquiry.</p>
-      </form>
+      <div class="footer-bottom">
+        <div>© <span id="year">2026</span> Databeryl Technologies. All rights reserved.</div>
+        <div>Website, Mobile App &amp; Software Development</div>
+      </div>
     </div>
+  </footer>
 
-    <div class="eq-done" hidden>
-      <div class="eq-done-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
-      <h3>Thank you, <span data-first-name></span>!</h3>
-      <p>We've received your enquiry for <b data-sum-services></b> in <b data-sum-industry></b>. Our team will contact you within one business day.</p>
-      <button type="button" class="btn btn-outline" data-restart>Start a new enquiry</button>
-    </div>
+  <!-- ================= FLOATING WHATSAPP & CALL FABS ================= -->
+  <div class="fab-container" aria-label="Quick contact actions">
+    <a href="https://wa.me/917620102751?text=Hi%20Databeryl%20Team%2C%20I%20need%20help%20with%20website%2Fapp%2Fsoftware%20development." target="_blank" rel="noopener noreferrer" class="fab fab-whatsapp" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.1-1.3A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.4-4.7-5.6-4.9-.2-.2-1.3-1.7-1.3-3.3 0-1.6.8-2.3 1.1-2.6.3-.3.6-.4.8-.4h.6c.2 0 .5 0 .7.6.2.6.9 2.1.9 2.2.1.2.1.4 0 .6-.1.2-.2.4-.4.6-.2.2-.3.4-.5.6-.2.2-.3.4-.1.7.2.4.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1.1 1.2-1.5.2-.4.5-.3.8-.2.3.1 2.1 1 2.5 1.2.4.2.6.3.7.4.1.2.1.8-.2 1.5z"/></svg>
+    </a>
+    <a href="tel:+917620102751" class="fab fab-call" aria-label="Call +91 76201 02751">
+      <span class="ripple" aria-hidden="true"></span>
+      <span class="ripple ripple-2" aria-hidden="true"></span>
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a11 11 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2"/></svg>
+    </a>
   </div>
-</template>
 
-<script src="js/config.js"></script>
-<script src="js/main.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
