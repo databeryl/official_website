@@ -173,7 +173,22 @@
     });
   }
 
-  // 5b. Personalize thank-you.html if enquiry details exist in sessionStorage
+  // 5b. Redirect to thank-you.html in the background when any phone/call link is clicked
+  const isThankYouPage = /thank-you\.html$/i.test(window.location.pathname);
+  if (!isThankYouPage) {
+    document.addEventListener('click', (e) => {
+      const telLink = e.target.closest('a[href^="tel:"]');
+      if (!telLink) return;
+      try {
+        sessionStorage.setItem('databeryl_enquiry', JSON.stringify({ source: 'call' }));
+      } catch (_) {}
+      setTimeout(() => {
+        window.location.href = 'thank-you.html';
+      }, 350);
+    });
+  }
+
+  // 5c. Personalize thank-you.html if enquiry details exist in sessionStorage
   const thankYouTitle = document.getElementById('thankyou-title');
   const thankYouSub = document.getElementById('thankyou-sub');
   if (thankYouTitle && thankYouSub) {
@@ -181,11 +196,16 @@
       const raw = sessionStorage.getItem('databeryl_enquiry');
       if (raw) {
         const info = JSON.parse(raw);
-        if (info.name) {
-          thankYouTitle.textContent = `Thank You, ${info.name}!`;
-        }
-        if (info.service) {
-          thankYouSub.textContent = `We've received your request for ${info.service}. Our engineering team will call or WhatsApp you shortly with a free consultation and quote.`;
+        if (info.source === 'call') {
+          thankYouTitle.textContent = 'Thank You for Calling Us!';
+          thankYouSub.textContent = 'Your call to +91 76201 02751 is connecting. Our engineering team is ready to help you with a free consultation and quote.';
+        } else {
+          if (info.name) {
+            thankYouTitle.textContent = `Thank You, ${info.name}!`;
+          }
+          if (info.service) {
+            thankYouSub.textContent = `We've received your request for ${info.service}. Our engineering team will call or WhatsApp you shortly with a free consultation and quote.`;
+          }
         }
       }
     } catch (_) {}
