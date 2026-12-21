@@ -165,9 +165,30 @@
         }
       }
 
-      callbackForm.hidden = true;
-      callbackSuccess.hidden = false;
+      try {
+        sessionStorage.setItem('databeryl_enquiry', JSON.stringify({ name, service }));
+      } catch (_) {}
+
+      window.location.href = 'thank-you.html';
     });
+  }
+
+  // 5b. Personalize thank-you.html if enquiry details exist in sessionStorage
+  const thankYouTitle = document.getElementById('thankyou-title');
+  const thankYouSub = document.getElementById('thankyou-sub');
+  if (thankYouTitle && thankYouSub) {
+    try {
+      const raw = sessionStorage.getItem('databeryl_enquiry');
+      if (raw) {
+        const info = JSON.parse(raw);
+        if (info.name) {
+          thankYouTitle.textContent = `Thank You, ${info.name}!`;
+        }
+        if (info.service) {
+          thankYouSub.textContent = `We've received your request for ${info.service}. Our engineering team will call or WhatsApp you shortly with a free consultation and quote.`;
+        }
+      }
+    } catch (_) {}
   }
 
   // 6. Current year in footer
