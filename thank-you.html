@@ -1,21 +1,23 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NHCF8XW5"></script>
+  <!-- Event snippet for Contact (1) conversion page
+  In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'GTM-NHCF8XW5');
-    gtag('config', 'AW-18645093162');
+  function gtag_report_conversion(url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') {
+        window.location = url;
+      }
+    };
+    gtag('event', 'conversion', {
+        'send_to': 'AW-18645093162/dgXtCJmCx9EdEKqW1rpF',
+        'event_callback': callback
+    });
+    return false;
+  }
   </script>
 
-  <!-- Event snippet for Contact conversion page -->
-  <script>
-    gtag('event', 'conversion', {'send_to': 'AW-18645093162/mABOCL_fstAdEKqW1rpF'});
-  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thank You | Databeryl Technologies</title>
